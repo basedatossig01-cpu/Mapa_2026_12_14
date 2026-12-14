@@ -1,0 +1,903 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document id="root_doc">
+    <Schema id="Lote_K.schema">
+      <SimpleField name="Cédula" type="double"/>
+      <SimpleField name="cedula" type="string"/>
+      <SimpleField name="Shape_Leng" type="double"/>
+      <SimpleField name="Cédula_1" type="double"/>
+      <SimpleField name="Nombres_y_" type="string"/>
+      <SimpleField name="Sexo" type="string"/>
+      <SimpleField name="Cambio_de_" type="string"/>
+      <SimpleField name="Titular_se" type="string"/>
+      <SimpleField name="Cédula_Ti" type="double"/>
+      <SimpleField name="ci_UNIF" type="double"/>
+      <SimpleField name="Situación" type="string"/>
+      <SimpleField name="Comunidad" type="string"/>
+      <SimpleField name="Modelo_imp" type="string"/>
+      <SimpleField name="Departamen" type="string"/>
+      <SimpleField name="Distrito" type="string"/>
+      <SimpleField name="Localidad" type="string"/>
+      <SimpleField name="Teléfono" type="string"/>
+      <SimpleField name="Vivienda_L" type="double"/>
+      <SimpleField name="Vivienda_1" type="double"/>
+      <SimpleField name="Superficie" type="double"/>
+      <SimpleField name="Situaci_1" type="string"/>
+      <SimpleField name="Plantado" type="string"/>
+      <SimpleField name="Fecha_Plan" type="string"/>
+      <SimpleField name="Jornales" type="double"/>
+      <SimpleField name="Monto" type="double"/>
+      <SimpleField name="Grupo_de_p" type="string"/>
+      <SimpleField name="Estado_del" type="string"/>
+      <SimpleField name="Empresa" type="string"/>
+      <SimpleField name="Lote" type="string"/>
+      <SimpleField name="Sup_SIG" type="double"/>
+      <SimpleField name="X" type="double"/>
+      <SimpleField name="Y" type="double"/>
+      <SimpleField name="Shape_Le_1" type="double"/>
+      <SimpleField name="Shape_Area" type="double"/>
+    </Schema>
+    <Document id="Lote_K">
+      <name>Lote_K</name>
+      <Placemark id="Lote_K.1">
+        <ExtendedData>
+          <SchemaData schemaUrl="#Lote_K.schema">
+            <SimpleData name="Cédula">2280644.00000000000</SimpleData>
+            <SimpleData name="cedula">2280644</SimpleData>
+            <SimpleData name="Shape_Leng">0.00443507249</SimpleData>
+            <SimpleData name="Cédula_1">0.00000000000</SimpleData>
+            <SimpleData name="Nombres_y_">DE LOS SANTOS VELAZQUEZ MARTINEZ</SimpleData>
+            <SimpleData name="Sexo">Hombre</SimpleData>
+            <SimpleData name="Cambio_de_">NO</SimpleData>
+            <SimpleData name="Titular_se">NO</SimpleData>
+            <SimpleData name="Cédula_Ti">0.00000000000</SimpleData>
+            <SimpleData name="ci_UNIF">2280644.00000000000</SimpleData>
+            <SimpleData name="Situación">NO</SimpleData>
+            <SimpleData name="Comunidad">Campesina</SimpleData>
+            <SimpleData name="Modelo_imp">Modelo 5</SimpleData>
+            <SimpleData name="Departamen">GUAIRA</SimpleData>
+            <SimpleData name="Distrito">PASO YOBAI</SimpleData>
+            <SimpleData name="Localidad">PIKYRY</SimpleData>
+            <SimpleData name="Teléfono">0982572764</SimpleData>
+            <SimpleData name="Vivienda_L">-25.78559480000</SimpleData>
+            <SimpleData name="Vivienda_1">-55.86453810000</SimpleData>
+            <SimpleData name="Superficie">0.70000000000</SimpleData>
+            <SimpleData name="Situaci_1">Par?metro</SimpleData>
+            <SimpleData name="Plantado">SI</SimpleData>
+            <SimpleData name="Jornales">0.00000000000</SimpleData>
+            <SimpleData name="Monto">0.00000000000</SimpleData>
+            <SimpleData name="Grupo_de_p">K-GN-XX-XX-XX</SimpleData>
+            <SimpleData name="Estado_del">Activo</SimpleData>
+            <SimpleData name="Empresa">Hyh Consultores SRL</SimpleData>
+            <SimpleData name="Lote">K</SimpleData>
+            <SimpleData name="Sup_SIG">0.71636207664</SimpleData>
+            <SimpleData name="X">-55.86671733000</SimpleData>
+            <SimpleData name="Y">-25.78409306000</SimpleData>
+            <SimpleData name="Shape_Le_1">533.93725239100</SimpleData>
+            <SimpleData name="Shape_Area">8872.37050225000</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -55.8663735998313,-25.7851538000683,0
+                -55.8665075997256,-25.7851953000168,0
+                -55.866946700728,-25.7843566999285,0
+                -55.8669316997611,-25.7842567000617,0
+                -55.8671366998005,-25.7837000001322,0
+                -55.8665832998563,-25.783336699434,0
+                -55.8663700002819,-25.7837100003314,0
+                -55.8666683002451,-25.7843611002184,0
+                -55.8663735998313,-25.7851538000683,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="Lote_K.2">
+        <ExtendedData>
+          <SchemaData schemaUrl="#Lote_K.schema">
+            <SimpleData name="Cédula">2415053.00000000000</SimpleData>
+            <SimpleData name="cedula">2415053</SimpleData>
+            <SimpleData name="Shape_Leng">0.00561337024</SimpleData>
+            <SimpleData name="Cédula_1">0.00000000000</SimpleData>
+            <SimpleData name="Nombres_y_">ADELAIDA BAEZ DE MOREL</SimpleData>
+            <SimpleData name="Sexo">Mujer</SimpleData>
+            <SimpleData name="Cambio_de_">NO</SimpleData>
+            <SimpleData name="Titular_se">NO</SimpleData>
+            <SimpleData name="Cédula_Ti">0.00000000000</SimpleData>
+            <SimpleData name="ci_UNIF">2415053.00000000000</SimpleData>
+            <SimpleData name="Situación">NO</SimpleData>
+            <SimpleData name="Comunidad">Campesina</SimpleData>
+            <SimpleData name="Modelo_imp">Modelo 1</SimpleData>
+            <SimpleData name="Departamen">GUAIRA</SimpleData>
+            <SimpleData name="Distrito">PASO YOBAI</SimpleData>
+            <SimpleData name="Localidad">CIERVO CUA</SimpleData>
+            <SimpleData name="Teléfono">0984286967</SimpleData>
+            <SimpleData name="Vivienda_L">-25.70681170000</SimpleData>
+            <SimpleData name="Vivienda_1">-55.76549370000</SimpleData>
+            <SimpleData name="Superficie">0.80000000000</SimpleData>
+            <SimpleData name="Situaci_1">Par?metro</SimpleData>
+            <SimpleData name="Plantado">SI</SimpleData>
+            <SimpleData name="Jornales">0.00000000000</SimpleData>
+            <SimpleData name="Monto">0.00000000000</SimpleData>
+            <SimpleData name="Grupo_de_p">K-GN-XX-XX-XX</SimpleData>
+            <SimpleData name="Estado_del">Activo</SimpleData>
+            <SimpleData name="Empresa">Hyh Consultores SRL</SimpleData>
+            <SimpleData name="Lote">K</SimpleData>
+            <SimpleData name="Sup_SIG">0.84040595918</SimpleData>
+            <SimpleData name="X">-55.76135374000</SimpleData>
+            <SimpleData name="Y">-25.70734005000</SimpleData>
+            <SimpleData name="Shape_Le_1">642.05547748300</SimpleData>
+            <SimpleData name="Shape_Area">10395.39947850000</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -55.7616152999424,-25.7072480007445,0
+                -55.7613724996941,-25.7073130993087,0
+                -55.7612975002494,-25.7071585998347,0
+                -55.761041900805,-25.7071569996458,0
+                -55.7610503000529,-25.7072018000709,0
+                -55.7609975994884,-25.7072337997861,0
+                -55.7609206992085,-25.707298400576,0
+                -55.7607423997943,-25.7073438994611,0
+                -55.7606245992195,-25.707327700102,0
+                -55.7605863004457,-25.7072008004591,0
+                -55.7602602991341,-25.7072167003567,0
+                -55.7602385994301,-25.7076396001068,0
+                -55.7624199999941,-25.7074083002693,0
+                -55.7623933002672,-25.7070066999647,0
+                -55.7615996000862,-25.7071028004171,0
+                -55.7616152999424,-25.7072480007445,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="Lote_K.3">
+        <ExtendedData>
+          <SchemaData schemaUrl="#Lote_K.schema">
+            <SimpleData name="Cédula">2595031.00000000000</SimpleData>
+            <SimpleData name="cedula">2595031</SimpleData>
+            <SimpleData name="Shape_Leng">0.00372318489</SimpleData>
+            <SimpleData name="Cédula_1">0.00000000000</SimpleData>
+            <SimpleData name="Nombres_y_">ESTELVINA REYES DUARTE</SimpleData>
+            <SimpleData name="Sexo">Mujer</SimpleData>
+            <SimpleData name="Cambio_de_">NO</SimpleData>
+            <SimpleData name="Titular_se">NO</SimpleData>
+            <SimpleData name="Cédula_Ti">0.00000000000</SimpleData>
+            <SimpleData name="ci_UNIF">2595031.00000000000</SimpleData>
+            <SimpleData name="Situación">NO</SimpleData>
+            <SimpleData name="Comunidad">Campesina</SimpleData>
+            <SimpleData name="Modelo_imp">Modelo 5</SimpleData>
+            <SimpleData name="Departamen">GUAIRA</SimpleData>
+            <SimpleData name="Distrito">PASO YOBAI</SimpleData>
+            <SimpleData name="Localidad">ALBORADA</SimpleData>
+            <SimpleData name="Teléfono">0986645958</SimpleData>
+            <SimpleData name="Vivienda_L">-25.75947140000</SimpleData>
+            <SimpleData name="Vivienda_1">-55.82588010000</SimpleData>
+            <SimpleData name="Superficie">0.70000000000</SimpleData>
+            <SimpleData name="Situaci_1">Par?metro</SimpleData>
+            <SimpleData name="Plantado">SI</SimpleData>
+            <SimpleData name="Jornales">0.00000000000</SimpleData>
+            <SimpleData name="Monto">0.00000000000</SimpleData>
+            <SimpleData name="Grupo_de_p">K-GN-XX-XX-XX</SimpleData>
+            <SimpleData name="Estado_del">Activo</SimpleData>
+            <SimpleData name="Empresa">Hyh Consultores SRL</SimpleData>
+            <SimpleData name="Lote">K</SimpleData>
+            <SimpleData name="Sup_SIG">0.69763595010</SimpleData>
+            <SimpleData name="X">-55.82688925000</SimpleData>
+            <SimpleData name="Y">-25.75900932000</SimpleData>
+            <SimpleData name="Shape_Le_1">437.57874717500</SimpleData>
+            <SimpleData name="Shape_Area">8636.82932156000</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -55.8263099005795,-25.7595204997359,0
+                -55.8266700001426,-25.7596600002429,0
+                -55.8275764999773,-25.758498399847,0
+                -55.8268666997488,-25.7585100995633,0
+                -55.8263099005795,-25.7595204997359,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="Lote_K.4">
+        <ExtendedData>
+          <SchemaData schemaUrl="#Lote_K.schema">
+            <SimpleData name="Cédula">2990885.00000000000</SimpleData>
+            <SimpleData name="cedula">2990885</SimpleData>
+            <SimpleData name="Shape_Leng">0.00355561409</SimpleData>
+            <SimpleData name="Cédula_1">0.00000000000</SimpleData>
+            <SimpleData name="Nombres_y_">ANTONIO  NU?EZ GIMENEZ</SimpleData>
+            <SimpleData name="Sexo">Hombre</SimpleData>
+            <SimpleData name="Cambio_de_">NO</SimpleData>
+            <SimpleData name="Titular_se">NO</SimpleData>
+            <SimpleData name="Cédula_Ti">0.00000000000</SimpleData>
+            <SimpleData name="ci_UNIF">2990885.00000000000</SimpleData>
+            <SimpleData name="Situación">NO</SimpleData>
+            <SimpleData name="Comunidad">Campesina</SimpleData>
+            <SimpleData name="Modelo_imp">Modelo 1</SimpleData>
+            <SimpleData name="Departamen">GUAIRA</SimpleData>
+            <SimpleData name="Distrito">PASO YOBAI</SimpleData>
+            <SimpleData name="Localidad">PIKYRY</SimpleData>
+            <SimpleData name="Teléfono">982307141</SimpleData>
+            <SimpleData name="Vivienda_L">-25.80495330000</SimpleData>
+            <SimpleData name="Vivienda_1">-55.87361170000</SimpleData>
+            <SimpleData name="Superficie">0.90000000000</SimpleData>
+            <SimpleData name="Situaci_1">Par?metro</SimpleData>
+            <SimpleData name="Plantado">SI</SimpleData>
+            <SimpleData name="Fecha_Plan">2022/12/17</SimpleData>
+            <SimpleData name="Jornales">0.00000000000</SimpleData>
+            <SimpleData name="Monto">0.00000000000</SimpleData>
+            <SimpleData name="Grupo_de_p">K-GN-XX-XX-XX</SimpleData>
+            <SimpleData name="Estado_del">Activo</SimpleData>
+            <SimpleData name="Empresa">Hyh Consultores SRL</SimpleData>
+            <SimpleData name="Lote">K</SimpleData>
+            <SimpleData name="Sup_SIG">0.85176317615</SimpleData>
+            <SimpleData name="X">-55.87606136000</SimpleData>
+            <SimpleData name="Y">-25.80473576000</SimpleData>
+            <SimpleData name="Shape_Le_1">418.75328686100</SimpleData>
+            <SimpleData name="Shape_Area">10552.40298620000</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -55.8761421066062,-25.8053327882915,0
+                -55.876177023223,-25.8052762294853,0
+                -55.8766532003922,-25.8044704000388,0
+                -55.8759850002462,-25.8041134000033,0
+                -55.875470800086,-25.8050449005734,0
+                -55.8761421066062,-25.8053327882915,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="Lote_K.5">
+        <ExtendedData>
+          <SchemaData schemaUrl="#Lote_K.schema">
+            <SimpleData name="Cédula">4216371.00000000000</SimpleData>
+            <SimpleData name="cedula">4216371</SimpleData>
+            <SimpleData name="Shape_Leng">0.00364384724</SimpleData>
+            <SimpleData name="Cédula_1">0.00000000000</SimpleData>
+            <SimpleData name="Nombres_y_">VILMA VALDEZ GIMENEZ</SimpleData>
+            <SimpleData name="Sexo">Mujer</SimpleData>
+            <SimpleData name="Cambio_de_">NO</SimpleData>
+            <SimpleData name="Titular_se">NO</SimpleData>
+            <SimpleData name="Cédula_Ti">0.00000000000</SimpleData>
+            <SimpleData name="ci_UNIF">4216371.00000000000</SimpleData>
+            <SimpleData name="Situación">NO</SimpleData>
+            <SimpleData name="Comunidad">Campesina</SimpleData>
+            <SimpleData name="Modelo_imp">Modelo 1</SimpleData>
+            <SimpleData name="Departamen">GUAIRA</SimpleData>
+            <SimpleData name="Distrito">PASO YOBAI</SimpleData>
+            <SimpleData name="Localidad">PIKYRY</SimpleData>
+            <SimpleData name="Teléfono">0982184937</SimpleData>
+            <SimpleData name="Vivienda_L">-25.80238070000</SimpleData>
+            <SimpleData name="Vivienda_1">-55.86854640000</SimpleData>
+            <SimpleData name="Superficie">0.90000000000</SimpleData>
+            <SimpleData name="Situaci_1">Par?metro</SimpleData>
+            <SimpleData name="Plantado">SI</SimpleData>
+            <SimpleData name="Fecha_Plan">2026/08/28</SimpleData>
+            <SimpleData name="Jornales">0.00000000000</SimpleData>
+            <SimpleData name="Monto">0.00000000000</SimpleData>
+            <SimpleData name="Grupo_de_p">K-GN-XX-XX-XX</SimpleData>
+            <SimpleData name="Estado_del">Activo</SimpleData>
+            <SimpleData name="Empresa">Hyh Consultores SRL</SimpleData>
+            <SimpleData name="Lote">K</SimpleData>
+            <SimpleData name="Sup_SIG">0.79796194179</SimpleData>
+            <SimpleData name="X">-55.86005635000</SimpleData>
+            <SimpleData name="Y">-25.81286998000</SimpleData>
+            <SimpleData name="Shape_Le_1">428.71295938800</SimpleData>
+            <SimpleData name="Shape_Area">9887.75841530000</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -55.85943169959,-25.8132582996643,0
+                -55.8599054001039,-25.8134931998351,0
+                -55.8606965005606,-25.8125772002356,0
+                -55.8601436000796,-25.8122291007718,0
+                -55.85943169959,-25.8132582996643,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="Lote_K.6">
+        <ExtendedData>
+          <SchemaData schemaUrl="#Lote_K.schema">
+            <SimpleData name="Cédula">4769231.00000000000</SimpleData>
+            <SimpleData name="cedula">4769231</SimpleData>
+            <SimpleData name="Shape_Leng">0.00361180955</SimpleData>
+            <SimpleData name="Cédula_1">0.00000000000</SimpleData>
+            <SimpleData name="Nombres_y_">MARIA MARTA VERA MOREL</SimpleData>
+            <SimpleData name="Sexo">Mujer</SimpleData>
+            <SimpleData name="Cambio_de_">NO</SimpleData>
+            <SimpleData name="Titular_se">NO</SimpleData>
+            <SimpleData name="Cédula_Ti">0.00000000000</SimpleData>
+            <SimpleData name="ci_UNIF">4769231.00000000000</SimpleData>
+            <SimpleData name="Situación">NO</SimpleData>
+            <SimpleData name="Comunidad">Campesina</SimpleData>
+            <SimpleData name="Modelo_imp">Modelo 1</SimpleData>
+            <SimpleData name="Departamen">GUAIRA</SimpleData>
+            <SimpleData name="Distrito">PASO YOBAI</SimpleData>
+            <SimpleData name="Localidad">PIKYRY</SimpleData>
+            <SimpleData name="Teléfono">0984926762</SimpleData>
+            <SimpleData name="Vivienda_L">-25.81479110000</SimpleData>
+            <SimpleData name="Vivienda_1">-55.87461050000</SimpleData>
+            <SimpleData name="Superficie">0.90000000000</SimpleData>
+            <SimpleData name="Situaci_1">Par?metro</SimpleData>
+            <SimpleData name="Plantado">SI</SimpleData>
+            <SimpleData name="Fecha_Plan">2026/08/28</SimpleData>
+            <SimpleData name="Jornales">0.00000000000</SimpleData>
+            <SimpleData name="Monto">0.00000000000</SimpleData>
+            <SimpleData name="Grupo_de_p">K-GN-XX-XX-XX</SimpleData>
+            <SimpleData name="Estado_del">Activo</SimpleData>
+            <SimpleData name="Empresa">Hyh Consultores SRL</SimpleData>
+            <SimpleData name="Lote">K</SimpleData>
+            <SimpleData name="Sup_SIG">0.81559802871</SimpleData>
+            <SimpleData name="X">-55.87769366000</SimpleData>
+            <SimpleData name="Y">-25.81596714000</SimpleData>
+            <SimpleData name="Shape_Le_1">418.32523232100</SimpleData>
+            <SimpleData name="Shape_Area">10106.81465060000</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -55.8769345994516,-25.8161153998471,0
+                -55.8776766995044,-25.8164932998621,0
+                -55.87838149971,-25.8157764996129,0
+                -55.8778699001726,-25.8154331992727,0
+                -55.8769345994516,-25.8161153998471,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="Lote_K.7">
+        <ExtendedData>
+          <SchemaData schemaUrl="#Lote_K.schema">
+            <SimpleData name="Cédula">4860708.00000000000</SimpleData>
+            <SimpleData name="cedula">4860708</SimpleData>
+            <SimpleData name="Shape_Leng">0.00343459773</SimpleData>
+            <SimpleData name="Cédula_1">0.00000000000</SimpleData>
+            <SimpleData name="Nombres_y_">FATIMA MARIA CHAVEZ SOSA</SimpleData>
+            <SimpleData name="Sexo">Mujer</SimpleData>
+            <SimpleData name="Cambio_de_">NO</SimpleData>
+            <SimpleData name="Titular_se">NO</SimpleData>
+            <SimpleData name="Cédula_Ti">0.00000000000</SimpleData>
+            <SimpleData name="ci_UNIF">4860708.00000000000</SimpleData>
+            <SimpleData name="Situación">NO</SimpleData>
+            <SimpleData name="Comunidad">Campesina</SimpleData>
+            <SimpleData name="Modelo_imp">Modelo 1</SimpleData>
+            <SimpleData name="Departamen">GUAIRA</SimpleData>
+            <SimpleData name="Distrito">PASO YOBAI</SimpleData>
+            <SimpleData name="Localidad">COLONIA NAVIDAD</SimpleData>
+            <SimpleData name="Teléfono">983905741</SimpleData>
+            <SimpleData name="Vivienda_L">-25.78206040000</SimpleData>
+            <SimpleData name="Vivienda_1">-55.89033360000</SimpleData>
+            <SimpleData name="Superficie">0.80000000000</SimpleData>
+            <SimpleData name="Situaci_1">Par?metro</SimpleData>
+            <SimpleData name="Plantado">SI</SimpleData>
+            <SimpleData name="Jornales">0.00000000000</SimpleData>
+            <SimpleData name="Monto">0.00000000000</SimpleData>
+            <SimpleData name="Grupo_de_p">K-GN-XX-XX-XX</SimpleData>
+            <SimpleData name="Estado_del">Activo</SimpleData>
+            <SimpleData name="Empresa">Hyh Consultores SRL</SimpleData>
+            <SimpleData name="Lote">K</SimpleData>
+            <SimpleData name="Sup_SIG">0.80267973469</SimpleData>
+            <SimpleData name="X">-55.87896638000</SimpleData>
+            <SimpleData name="Y">-25.79465652000</SimpleData>
+            <SimpleData name="Shape_Le_1">400.26059420600</SimpleData>
+            <SimpleData name="Shape_Area">9943.19410798000</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -55.8783223007328,-25.7947371006583,0
+                -55.8791413998802,-25.7951977002348,0
+                -55.879613299272,-25.7945450001754,0
+                -55.8787704998725,-25.7941337007129,0
+                -55.8783223007328,-25.7947371006583,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="Lote_K.8">
+        <ExtendedData>
+          <SchemaData schemaUrl="#Lote_K.schema">
+            <SimpleData name="Cédula">5067333.00000000000</SimpleData>
+            <SimpleData name="cedula">5067333</SimpleData>
+            <SimpleData name="Shape_Leng">0.00523217500</SimpleData>
+            <SimpleData name="Cédula_1">0.00000000000</SimpleData>
+            <SimpleData name="Nombres_y_">ISABEL BAEZ FRETES</SimpleData>
+            <SimpleData name="Sexo">Mujer</SimpleData>
+            <SimpleData name="Cambio_de_">NO</SimpleData>
+            <SimpleData name="Titular_se">NO</SimpleData>
+            <SimpleData name="Cédula_Ti">0.00000000000</SimpleData>
+            <SimpleData name="ci_UNIF">5067333.00000000000</SimpleData>
+            <SimpleData name="Situación">NO</SimpleData>
+            <SimpleData name="Comunidad">Campesina</SimpleData>
+            <SimpleData name="Modelo_imp">Modelo 2</SimpleData>
+            <SimpleData name="Departamen">GUAIRA</SimpleData>
+            <SimpleData name="Distrito">PASO YOBAI</SimpleData>
+            <SimpleData name="Localidad">COLONIA NAVIDAD</SimpleData>
+            <SimpleData name="Teléfono">0982802596</SimpleData>
+            <SimpleData name="Vivienda_L">-25.80794510000</SimpleData>
+            <SimpleData name="Vivienda_1">-55.87877160000</SimpleData>
+            <SimpleData name="Superficie">0.90000000000</SimpleData>
+            <SimpleData name="Situaci_1">Par?metro</SimpleData>
+            <SimpleData name="Plantado">SI</SimpleData>
+            <SimpleData name="Fecha_Plan">2026/11/19</SimpleData>
+            <SimpleData name="Jornales">0.00000000000</SimpleData>
+            <SimpleData name="Monto">0.00000000000</SimpleData>
+            <SimpleData name="Grupo_de_p">K-GN-XX-XX-XX</SimpleData>
+            <SimpleData name="Estado_del">Activo</SimpleData>
+            <SimpleData name="Empresa">Hyh Consultores SRL</SimpleData>
+            <SimpleData name="Lote">K</SimpleData>
+            <SimpleData name="Sup_SIG">0.81072724485</SimpleData>
+            <SimpleData name="X">-55.88301392000</SimpleData>
+            <SimpleData name="Y">-25.80941488000</SimpleData>
+            <SimpleData name="Shape_Le_1">617.34536129200</SimpleData>
+            <SimpleData name="Shape_Area">10045.30327270000</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <MultiGeometry>
+          <Polygon>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>
+                  -55.8832232996155,-25.8099150003072,0
+                  -55.8835223002646,-25.8092584008437,0
+                  -55.8833071007534,-25.8091126005999,0
+                  -55.8831267001798,-25.8090433007806,0
+                  -55.8828037998526,-25.8089183002757,0
+                  -55.8824955995567,-25.8096085000674,0
+                  -55.8832232996155,-25.8099150003072,0
+                </coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+          <Polygon>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>
+                  -55.879086799379,-25.8080418001606,0
+                  -55.879685900215,-25.8072958000662,0
+                  -55.8795268004933,-25.8072192999514,0
+                  -55.8791714997305,-25.8077349004207,0
+                  -55.8790055000491,-25.8080050003771,0
+                  -55.879086799379,-25.8080418001606,0
+                </coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="Lote_K.9">
+        <ExtendedData>
+          <SchemaData schemaUrl="#Lote_K.schema">
+            <SimpleData name="Cédula">5851569.00000000000</SimpleData>
+            <SimpleData name="cedula">5851569</SimpleData>
+            <SimpleData name="Shape_Leng">0.00322442289</SimpleData>
+            <SimpleData name="Cédula_1">0.00000000000</SimpleData>
+            <SimpleData name="Nombres_y_">JUAN ALCIDES PEREIRA RAMIREZ</SimpleData>
+            <SimpleData name="Sexo">Hombre</SimpleData>
+            <SimpleData name="Cambio_de_">NO</SimpleData>
+            <SimpleData name="Titular_se">NO</SimpleData>
+            <SimpleData name="Cédula_Ti">0.00000000000</SimpleData>
+            <SimpleData name="ci_UNIF">5851569.00000000000</SimpleData>
+            <SimpleData name="Situación">NO</SimpleData>
+            <SimpleData name="Comunidad">Campesina</SimpleData>
+            <SimpleData name="Modelo_imp">Modelo 5</SimpleData>
+            <SimpleData name="Departamen">GUAIRA</SimpleData>
+            <SimpleData name="Distrito">PASO YOBAI</SimpleData>
+            <SimpleData name="Localidad">PALMETA</SimpleData>
+            <SimpleData name="Teléfono">982552894</SimpleData>
+            <SimpleData name="Vivienda_L">-25.73300610000</SimpleData>
+            <SimpleData name="Vivienda_1">-55.80521160000</SimpleData>
+            <SimpleData name="Superficie">0.70000000000</SimpleData>
+            <SimpleData name="Situaci_1">Par?metro</SimpleData>
+            <SimpleData name="Plantado">SI</SimpleData>
+            <SimpleData name="Fecha_Plan">2025/08/08</SimpleData>
+            <SimpleData name="Jornales">0.00000000000</SimpleData>
+            <SimpleData name="Monto">0.00000000000</SimpleData>
+            <SimpleData name="Grupo_de_p">K-GN-XX-XX-XX</SimpleData>
+            <SimpleData name="Estado_del">Activo</SimpleData>
+            <SimpleData name="Empresa">Hyh Consultores SRL</SimpleData>
+            <SimpleData name="Lote">K</SimpleData>
+            <SimpleData name="Sup_SIG">0.69788852904</SimpleData>
+            <SimpleData name="X">-55.80635849000</SimpleData>
+            <SimpleData name="Y">-25.73105250000</SimpleData>
+            <SimpleData name="Shape_Le_1">376.52615410600</SimpleData>
+            <SimpleData name="Shape_Area">8635.93545345000</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -55.8059057001667,-25.7313816994643,0
+                -55.8060767995839,-25.7315768000568,0
+                -55.8070016996106,-25.7309916996291,0
+                -55.8065749001376,-25.7305417004083,0
+                -55.8058807997653,-25.7309774998865,0
+                -55.8058420006299,-25.7313102000489,0
+                -55.8059057001667,-25.7313816994643,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="Lote_K.10">
+        <ExtendedData>
+          <SchemaData schemaUrl="#Lote_K.schema">
+            <SimpleData name="Cédula">6075372.00000000000</SimpleData>
+            <SimpleData name="cedula">6075372</SimpleData>
+            <SimpleData name="Shape_Leng">0.00493330673</SimpleData>
+            <SimpleData name="Cédula_1">0.00000000000</SimpleData>
+            <SimpleData name="Nombres_y_">FATIMA ELIZABETH FERNANDEZ RAMIREZ</SimpleData>
+            <SimpleData name="Sexo">Mujer</SimpleData>
+            <SimpleData name="Cambio_de_">NO</SimpleData>
+            <SimpleData name="Titular_se">NO</SimpleData>
+            <SimpleData name="Cédula_Ti">0.00000000000</SimpleData>
+            <SimpleData name="ci_UNIF">6075372.00000000000</SimpleData>
+            <SimpleData name="Situación">NO</SimpleData>
+            <SimpleData name="Comunidad">Campesina</SimpleData>
+            <SimpleData name="Modelo_imp">Modelo 1</SimpleData>
+            <SimpleData name="Departamen">CAAZAPA</SimpleData>
+            <SimpleData name="Distrito">ABAI</SimpleData>
+            <SimpleData name="Localidad">GASPAR CUE</SimpleData>
+            <SimpleData name="Teléfono">0985593260</SimpleData>
+            <SimpleData name="Vivienda_L">-26.03912420000</SimpleData>
+            <SimpleData name="Vivienda_1">-55.85992620000</SimpleData>
+            <SimpleData name="Superficie">0.80000000000</SimpleData>
+            <SimpleData name="Situaci_1">Par?metro</SimpleData>
+            <SimpleData name="Plantado">SI</SimpleData>
+            <SimpleData name="Fecha_Plan">2026/09/02</SimpleData>
+            <SimpleData name="Jornales">0.00000000000</SimpleData>
+            <SimpleData name="Monto">0.00000000000</SimpleData>
+            <SimpleData name="Grupo_de_p">K-GN-XX-XX-XX</SimpleData>
+            <SimpleData name="Estado_del">Activo</SimpleData>
+            <SimpleData name="Empresa">Hyh Consultores SRL</SimpleData>
+            <SimpleData name="Lote">K</SimpleData>
+            <SimpleData name="Sup_SIG">0.80160583067</SimpleData>
+            <SimpleData name="X">-55.85953833000</SimpleData>
+            <SimpleData name="Y">-26.04553773000</SimpleData>
+            <SimpleData name="Shape_Le_1">583.32314305300</SimpleData>
+            <SimpleData name="Shape_Area">9971.70858416000</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <MultiGeometry>
+          <Polygon>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>
+                  -55.8592510968954,-26.0459636417752,0
+                  -55.8596882997576,-26.0460033002749,0
+                  -55.8597864999912,-26.0455162006715,0
+                  -55.8598700001935,-26.0455317007828,0
+                  -55.8598600001478,-26.0451633003937,0
+                  -55.8593038998678,-26.045108100283,0
+                  -55.8592510968954,-26.0459636417752,0
+                </coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+          <Polygon>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>
+                  -55.8599132998885,-26.0446367005775,0
+                  -55.8599350004908,-26.0441367003106,0
+                  -55.8593750006242,-26.0441299997925,0
+                  -55.859348299999,-26.0446317006338,0
+                  -55.8599132998885,-26.0446367005775,0
+                </coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="Lote_K.11">
+        <ExtendedData>
+          <SchemaData schemaUrl="#Lote_K.schema">
+            <SimpleData name="Cédula">6722098.00000000000</SimpleData>
+            <SimpleData name="cedula">6722098</SimpleData>
+            <SimpleData name="Shape_Leng">0.00340325488</SimpleData>
+            <SimpleData name="Cédula_1">0.00000000000</SimpleData>
+            <SimpleData name="Nombres_y_">MARINA BOGADO BRITEZ</SimpleData>
+            <SimpleData name="Sexo">Mujer</SimpleData>
+            <SimpleData name="Cambio_de_">NO</SimpleData>
+            <SimpleData name="Titular_se">NO</SimpleData>
+            <SimpleData name="Cédula_Ti">0.00000000000</SimpleData>
+            <SimpleData name="ci_UNIF">6722098.00000000000</SimpleData>
+            <SimpleData name="Situación">NO</SimpleData>
+            <SimpleData name="Comunidad">Campesina</SimpleData>
+            <SimpleData name="Modelo_imp">Modelo 5</SimpleData>
+            <SimpleData name="Departamen">GUAIRA</SimpleData>
+            <SimpleData name="Distrito">PASO YOBAI</SimpleData>
+            <SimpleData name="Localidad">CIERVO CUA</SimpleData>
+            <SimpleData name="Teléfono">0972290326</SimpleData>
+            <SimpleData name="Vivienda_L">-25.70633490000</SimpleData>
+            <SimpleData name="Vivienda_1">-55.76461040000</SimpleData>
+            <SimpleData name="Superficie">0.70000000000</SimpleData>
+            <SimpleData name="Situaci_1">Par?metro</SimpleData>
+            <SimpleData name="Plantado">SI</SimpleData>
+            <SimpleData name="Jornales">0.00000000000</SimpleData>
+            <SimpleData name="Monto">0.00000000000</SimpleData>
+            <SimpleData name="Grupo_de_p">K-GN-XX-XX-XX</SimpleData>
+            <SimpleData name="Estado_del">Activo</SimpleData>
+            <SimpleData name="Empresa">Hyh Consultores SRL</SimpleData>
+            <SimpleData name="Lote">K</SimpleData>
+            <SimpleData name="Sup_SIG">0.71166098762</SimpleData>
+            <SimpleData name="X">-55.76457006000</SimpleData>
+            <SimpleData name="Y">-25.70504410000</SimpleData>
+            <SimpleData name="Shape_Le_1">402.93378674900</SimpleData>
+            <SimpleData name="Shape_Area">8802.55294040000</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -55.7642533006906,-25.7045849996079,0
+                -55.7642117006081,-25.7055416995441,0
+                -55.7647033997671,-25.7055660005655,0
+                -55.764681700063,-25.7053617003977,0
+                -55.764917199703,-25.7053896996713,0
+                -55.7649561991627,-25.7045828004136,0
+                -55.7642533006906,-25.7045849996079,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="Lote_K.12">
+        <ExtendedData>
+          <SchemaData schemaUrl="#Lote_K.schema">
+            <SimpleData name="Cédula">6866496.00000000000</SimpleData>
+            <SimpleData name="cedula">6866496</SimpleData>
+            <SimpleData name="Shape_Leng">0.00485417056</SimpleData>
+            <SimpleData name="Cédula_1">0.00000000000</SimpleData>
+            <SimpleData name="Nombres_y_">NIMIA VILLALBA VERA</SimpleData>
+            <SimpleData name="Sexo">Mujer</SimpleData>
+            <SimpleData name="Cambio_de_">NO</SimpleData>
+            <SimpleData name="Titular_se">NO</SimpleData>
+            <SimpleData name="Cédula_Ti">0.00000000000</SimpleData>
+            <SimpleData name="ci_UNIF">6866496.00000000000</SimpleData>
+            <SimpleData name="Situación">NO</SimpleData>
+            <SimpleData name="Comunidad">Campesina</SimpleData>
+            <SimpleData name="Modelo_imp">Modelo 1</SimpleData>
+            <SimpleData name="Departamen">GUAIRA</SimpleData>
+            <SimpleData name="Distrito">PASO YOBAI</SimpleData>
+            <SimpleData name="Localidad">SAN MARCOS</SimpleData>
+            <SimpleData name="Teléfono">0976899743</SimpleData>
+            <SimpleData name="Vivienda_L">-25.71800390000</SimpleData>
+            <SimpleData name="Vivienda_1">-55.78163620000</SimpleData>
+            <SimpleData name="Superficie">0.80000000000</SimpleData>
+            <SimpleData name="Situaci_1">Par?metro</SimpleData>
+            <SimpleData name="Plantado">SI</SimpleData>
+            <SimpleData name="Fecha_Plan">2026/08/28</SimpleData>
+            <SimpleData name="Jornales">0.00000000000</SimpleData>
+            <SimpleData name="Monto">0.00000000000</SimpleData>
+            <SimpleData name="Grupo_de_p">K-GN-XX-XX-XX</SimpleData>
+            <SimpleData name="Estado_del">Activo</SimpleData>
+            <SimpleData name="Empresa">Hyh Consultores SRL</SimpleData>
+            <SimpleData name="Lote">K</SimpleData>
+            <SimpleData name="Sup_SIG">0.79891615614</SimpleData>
+            <SimpleData name="X">-55.78167694000</SimpleData>
+            <SimpleData name="Y">-25.71916831000</SimpleData>
+            <SimpleData name="Shape_Le_1">572.67840152500</SimpleData>
+            <SimpleData name="Shape_Area">9884.13510279000</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <MultiGeometry>
+          <Polygon>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>
+                  -55.7813372002525,-25.7200053001583,0
+                  -55.7819013997431,-25.7199475004718,0
+                  -55.7819698001638,-25.718891800258,0
+                  -55.7814416994729,-25.7188532999584,0
+                  -55.7813372002525,-25.7200053001583,0
+                </coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+          <Polygon>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>
+                  -55.7814933004994,-25.7179583002439,0
+                  -55.7820567004894,-25.7178900001306,0
+                  -55.7820666996369,-25.717700000147,0
+                  -55.7815133005909,-25.7177282004687,0
+                  -55.7814933004994,-25.7179583002439,0
+                </coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="Lote_K.13">
+        <ExtendedData>
+          <SchemaData schemaUrl="#Lote_K.schema">
+            <SimpleData name="Cédula">7129730.00000000000</SimpleData>
+            <SimpleData name="cedula">7129730</SimpleData>
+            <SimpleData name="Shape_Leng">0.00487613697</SimpleData>
+            <SimpleData name="Cédula_1">0.00000000000</SimpleData>
+            <SimpleData name="Nombres_y_">NORA ELIZABET  BARUA CHAMORRO</SimpleData>
+            <SimpleData name="Sexo">Mujer</SimpleData>
+            <SimpleData name="Cambio_de_">NO</SimpleData>
+            <SimpleData name="Titular_se">NO</SimpleData>
+            <SimpleData name="Cédula_Ti">0.00000000000</SimpleData>
+            <SimpleData name="ci_UNIF">7129730.00000000000</SimpleData>
+            <SimpleData name="Situación">NO</SimpleData>
+            <SimpleData name="Comunidad">Campesina</SimpleData>
+            <SimpleData name="Modelo_imp">Modelo 2</SimpleData>
+            <SimpleData name="Departamen">GUAIRA</SimpleData>
+            <SimpleData name="Distrito">PASO YOBAI</SimpleData>
+            <SimpleData name="Localidad">COLONIA NAVIDAD</SimpleData>
+            <SimpleData name="Teléfono">985766218</SimpleData>
+            <SimpleData name="Vivienda_L">-25.80737170000</SimpleData>
+            <SimpleData name="Vivienda_1">-55.87476670000</SimpleData>
+            <SimpleData name="Superficie">0.90000000000</SimpleData>
+            <SimpleData name="Situaci_1">Par?metro</SimpleData>
+            <SimpleData name="Plantado">SI</SimpleData>
+            <SimpleData name="Jornales">0.00000000000</SimpleData>
+            <SimpleData name="Monto">0.00000000000</SimpleData>
+            <SimpleData name="Grupo_de_p">K-GN-XX-XX-XX</SimpleData>
+            <SimpleData name="Estado_del">Activo</SimpleData>
+            <SimpleData name="Empresa">Hyh Consultores SRL</SimpleData>
+            <SimpleData name="Lote">K</SimpleData>
+            <SimpleData name="Sup_SIG">0.83836662015</SimpleData>
+            <SimpleData name="X">-55.87627019000</SimpleData>
+            <SimpleData name="Y">-25.80547180000</SimpleData>
+            <SimpleData name="Shape_Le_1">581.19780468000</SimpleData>
+            <SimpleData name="Shape_Area">10387.14026910000</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -55.876177023223,-25.8052762294853,0
+                -55.8761421066062,-25.8053327882915,0
+                -55.875539500544,-25.806308899991,0
+                -55.8758983002449,-25.8064033002366,0
+                -55.8769819999559,-25.8046909002608,0
+                -55.8766423999475,-25.8045223995578,0
+                -55.876177023223,-25.8052762294853,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="Lote_K.14">
+        <ExtendedData>
+          <SchemaData schemaUrl="#Lote_K.schema">
+            <SimpleData name="Cédula">7195487.00000000000</SimpleData>
+            <SimpleData name="cedula">7195487</SimpleData>
+            <SimpleData name="Shape_Leng">0.00441517402</SimpleData>
+            <SimpleData name="Cédula_1">0.00000000000</SimpleData>
+            <SimpleData name="Nombres_y_">MARINA CRISTALDO MIRANDA</SimpleData>
+            <SimpleData name="Sexo">Mujer</SimpleData>
+            <SimpleData name="Cambio_de_">NO</SimpleData>
+            <SimpleData name="Titular_se">NO</SimpleData>
+            <SimpleData name="Cédula_Ti">0.00000000000</SimpleData>
+            <SimpleData name="ci_UNIF">7195487.00000000000</SimpleData>
+            <SimpleData name="Situación">NO</SimpleData>
+            <SimpleData name="Comunidad">Campesina</SimpleData>
+            <SimpleData name="Modelo_imp">Modelo 5</SimpleData>
+            <SimpleData name="Departamen">GUAIRA</SimpleData>
+            <SimpleData name="Distrito">PASO YOBAI</SimpleData>
+            <SimpleData name="Localidad">ASENT. 8 DE DICIEMBRE</SimpleData>
+            <SimpleData name="Teléfono">0982458305</SimpleData>
+            <SimpleData name="Vivienda_L">-25.75752880000</SimpleData>
+            <SimpleData name="Vivienda_1">-55.94287650000</SimpleData>
+            <SimpleData name="Superficie">0.70000000000</SimpleData>
+            <SimpleData name="Situaci_1">Par?metro</SimpleData>
+            <SimpleData name="Plantado">SI</SimpleData>
+            <SimpleData name="Jornales">0.00000000000</SimpleData>
+            <SimpleData name="Monto">0.00000000000</SimpleData>
+            <SimpleData name="Grupo_de_p">K-GN-XX-XX-XX</SimpleData>
+            <SimpleData name="Estado_del">Activo</SimpleData>
+            <SimpleData name="Empresa">Hyh Consultores SRL</SimpleData>
+            <SimpleData name="Lote">K</SimpleData>
+            <SimpleData name="Sup_SIG">0.70225280717</SimpleData>
+            <SimpleData name="X">-55.94145374000</SimpleData>
+            <SimpleData name="Y">-25.75746504000</SimpleData>
+            <SimpleData name="Shape_Le_1">499.51917733900</SimpleData>
+            <SimpleData name="Shape_Area">8693.76297577000</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -55.9404664001237,-25.7576069000813,0
+                -55.9424082999515,-25.7576582995995,0
+                -55.9423866999605,-25.7573367007089,0
+                -55.9406317000175,-25.757250199919,0
+                -55.9404664001237,-25.7576069000813,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="Lote_K.15">
+        <ExtendedData>
+          <SchemaData schemaUrl="#Lote_K.schema">
+            <SimpleData name="Cédula">7324969.00000000000</SimpleData>
+            <SimpleData name="cedula">7324969</SimpleData>
+            <SimpleData name="Shape_Leng">0.00325866742</SimpleData>
+            <SimpleData name="Cédula_1">0.00000000000</SimpleData>
+            <SimpleData name="Nombres_y_">NILDA  FERNANDEZ LOPEZ</SimpleData>
+            <SimpleData name="Sexo">Mujer</SimpleData>
+            <SimpleData name="Cambio_de_">NO</SimpleData>
+            <SimpleData name="Titular_se">NO</SimpleData>
+            <SimpleData name="Cédula_Ti">0.00000000000</SimpleData>
+            <SimpleData name="ci_UNIF">7324969.00000000000</SimpleData>
+            <SimpleData name="Situación">NO</SimpleData>
+            <SimpleData name="Comunidad">Campesina</SimpleData>
+            <SimpleData name="Modelo_imp">Modelo 5</SimpleData>
+            <SimpleData name="Departamen">GUAIRA</SimpleData>
+            <SimpleData name="Distrito">PASO YOBAI</SimpleData>
+            <SimpleData name="Localidad">PALMETA</SimpleData>
+            <SimpleData name="Teléfono">985917287</SimpleData>
+            <SimpleData name="Vivienda_L">-25.75298440000</SimpleData>
+            <SimpleData name="Vivienda_1">-55.78857310000</SimpleData>
+            <SimpleData name="Superficie">0.70000000000</SimpleData>
+            <SimpleData name="Situaci_1">Par?metro</SimpleData>
+            <SimpleData name="Plantado">SI</SimpleData>
+            <SimpleData name="Jornales">0.00000000000</SimpleData>
+            <SimpleData name="Monto">0.00000000000</SimpleData>
+            <SimpleData name="Grupo_de_p">K-GN-XX-XX-XX</SimpleData>
+            <SimpleData name="Estado_del">Activo</SimpleData>
+            <SimpleData name="Empresa">Hyh Consultores SRL</SimpleData>
+            <SimpleData name="Lote">K</SimpleData>
+            <SimpleData name="Sup_SIG">0.69797346300</SimpleData>
+            <SimpleData name="X">-55.78827949000</SimpleData>
+            <SimpleData name="Y">-25.75338141000</SimpleData>
+            <SimpleData name="Shape_Le_1">378.55396950100</SimpleData>
+            <SimpleData name="Shape_Area">8640.19770136000</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -55.7876650004875,-25.7533379998095,0
+                -55.7879998996119,-25.7538598994246,0
+                -55.7889152999545,-25.753434900225,0
+                -55.7885099998612,-25.752894900181,0
+                -55.7876650004875,-25.7533379998095,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Document>
+  </Document>
+</kml>
